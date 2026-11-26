@@ -69,8 +69,9 @@ export const auth = betterAuth({
         definePayload: ({ user }) => ({ email: user.email, name: user.name }),
       },
     }),
+
     nextCookies(), // must stay last
   ],
 });
-// last session 
+// last session  to get somethink 
 export type Session = typeof auth.$Infer.Session;
